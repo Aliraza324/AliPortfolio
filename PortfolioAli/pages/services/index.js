@@ -1,41 +1,3 @@
-// icons
-import {
-  RxCrop,
-  RxPencil2,
-  RxDesktop,
-  RxReader,
-  RxRocket,
-} from "react-icons/rx";
-
-
-// data
-const serviceData = [
-  {
-    icon: <RxCrop />,
-    title: 'Branding',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing.',
-  },
-  {
-    icon: <RxPencil2 />,
-    title: 'Design',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-  },
-  {
-    icon: <RxDesktop />,
-    title: 'Development',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-  },
-  {
-    icon: <RxReader />,
-    title: 'Copywriting',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-  },
-  {
-    icon: <RxRocket />,
-    title: 'SEO',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-  },
-];
 import ServiceSlider from '../../components/ServiceSlider'
 import Bulb from '../../components/Bulb'
 import Circles from '../../components/Circles'
@@ -64,7 +26,7 @@ const Services = () => {
               initial='hidden'
               animate='show'
               exit='hidden'
-              className="mb-4 max-w-[400px] mx-auto xl:mx-0">I stay up-to-date with the latest trends, tools, and techniques, delivering solutions that are fresh, modern, and effective.I stand behind my work and offer a satisfaction guarantee, ensuring that you are completely happy with the final result</motion.p></div>
+              className="mb-4 max-w-[400px] mx-auto xl:mx-0">I build responsive, high-performance websites and web applications for clients and teams, with clean, maintainable code and a strong focus on performance, SEO and user experience.</motion.p></div>
           <motion.div
             variants={fadeIn('up', 0.6)}
             initial='hidden'

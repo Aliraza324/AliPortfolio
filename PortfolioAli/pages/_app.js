@@ -15,7 +15,8 @@ function MyApp({ Component, pageProps }) {
   return(
   <>
   <Head>
-    <title>Ali's Portfolio</title>
+    <title>Ali Raza | Frontend Developer</title>
+    <meta name="description" content="Ali Raza - Frontend Developer specializing in React.js, Next.js and Tailwind CSS. Building responsive, high-performance web applications." />
     <link rel="icon" type="image/svg+xml" href="/logo.svg" />
   </Head>
   <Layout>

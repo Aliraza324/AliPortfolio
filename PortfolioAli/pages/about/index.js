@@ -5,15 +5,16 @@ import {
   FaCss3,
   FaJs,
   FaReact,
-  FaWordpress,
-  FaFigma,
+  FaGitAlt,
 } from "react-icons/fa";
 
 import {
   SiNextdotjs,
-  SiFramer,
-  SiAdobexd,
-  SiAdobephotoshop,
+  SiRedux,
+  SiTailwindcss,
+  SiBootstrap,
+  SiFirebase,
+  SiVercel,
 } from "react-icons/si";
 
 
@@ -23,78 +24,74 @@ const aboutData = [
     title: 'skills',
     info: [
       {
-        title: 'Web Development',
+        title: 'Languages & Frameworks',
         icons: [
           <FaHtml5 />,
           <FaCss3 />,
           <FaJs />,
           <FaReact />,
           <SiNextdotjs />,
-          <FaWordpress />,
+          <SiRedux />,
+          <SiTailwindcss />,
+          <SiBootstrap />,
         ],
       },
       {
-        title: 'UI/UX Design',
-        icons: [<FaFigma />, ],
-      },
-    ],
-  },
-  {
-    title: 'awards',
-    info: [
-      {
-        title: 'Webby Awards - Honoree',
-        stage: '2011 - 2012',
+        title: 'Tools & Platforms',
+        icons: [<FaGitAlt />, <SiFirebase />, <SiVercel />],
       },
       {
-        title: 'Adobe Design Achievement Awards - Finalist',
-        stage: '2009 - 2010',
+        title: 'Responsive Design, Performance, SEO, UI/UX, REST APIs',
       },
     ],
   },
   {
     title: 'experience',
     info: [
-     
       {
-        title: 'Web Developer - Career Institute',
-        stage: '2023 - 2023',
+        title: 'Frontend Developer - Codesinc',
+        stage: 'Aug 2025 - Present',
       },
       {
-        title: 'Intern - VirtuenetZ Software Company',
-        stage: '2023 - 2024',
+        title: 'Freelance Frontend Developer - Fiverr',
+        stage: 'Jan 2024 - Present',
+      },
+      {
+        title: 'Intern Frontend Developer - VirtueNetz Limited',
+        stage: 'Oct 2023 - Dec 2023',
       },
     ],
   },
   {
-    title: 'credentials',
+    title: 'education',
     info: [
       {
-        title: 'Web Development - Career institute, Rahim yar khan, punjab',
-        stage: '2022',
+        title: 'B.S. Computer Science (Software Engineering) - The Islamia University of Bahawalpur',
+        stage: '2022 - 2026',
+      },
+    ],
+  },
+  {
+    title: 'certifications',
+    info: [
+      {
+        title: 'Certificate of Internship - VirtueNetz Limited',
       },
       {
-        title: 'Computer Science  - The Islamiya Univeristy Of Bahawalpur',
-        stage: '2022-2026',
-      },
-      {
-        title: 'Certified Frontend-Developer - VirtuenetZ Limited, Rahim yar khan, Punjab',
-        stage: '2023',
+        title: 'Effective Leadership Certification',
       },
     ],
   },
 ];
 // components
-import Avatar from '../../components/Avatar'
 import Circles from '../../components/Circles'
 //framer-motion
 import { motion } from "framer-motion";
-import { fadeIn, fadeInadeIn } from '../../variants'
+import { fadeIn } from '../../variants'
 // countup
 import Countup from 'react-countup'
 const About = () => {
   const [index, setIndex] = useState(0)
-  console.log(index)
   return (
     <div className="h-full bg-primary/30 py-32 text-center xl:text-left">
       <Circles />
@@ -115,13 +112,13 @@ const About = () => {
         initial='hidden'
         animate='show'
         exit='hidden'
-          className="h2">Captivating <span className="text-accent">stories</span> birth magnificant design.</motion.h2>
-          <p 
+          className="h2">Captivating <span className="text-accent">stories</span> birth magnificent design.</motion.h2>
+          <motion.p 
           variants={fadeIn('right', 0.4)}
         initial='hidden'
         animate='show'
         exit='hidden'
-          className="max-w-[500px] mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0">3 year ago, i began freelancer as a developer. Since then, I,ve done remote work for agenices, consulted for startup, and collaborated on digital products for business and consumer use.</p>
+          className="max-w-[500px] mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0">Frontend Developer with 1+ years of hands-on experience building responsive, high-performance web applications with React.js, Next.js and Tailwind CSS. I deliver client projects that improve site performance, SEO and user experience, and I'm open to remote frontend roles and freelance work.</motion.p>
           {/* counter */}
           <motion.div
           variants={fadeIn('right', 0.6)}
@@ -133,23 +130,23 @@ const About = () => {
               {/* experience */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <Countup start={0} end={3} duration={5} /> +
+                  <Countup start={0} end={1} duration={5} /> +
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">Years of experience</div>
               </div>
               {/* clients */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <Countup start={0} end={100} duration={5} /> +
+                  <Countup start={0} end={5} duration={5} /> +
                 </div>
-                <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">Satisfied clients</div>
+                <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">Websites delivered</div>
               </div>
               {/* project */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <Countup start={0} end={200} duration={5} /> +
+                  <Countup start={0} end={32} duration={5} />%
                 </div>
-                <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">Finished project</div>
+                <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">Faster load times</div>
               </div>
             </div>
           </motion.div>
@@ -191,7 +188,9 @@ const About = () => {
             {aboutData[index].info.map((item, itemIndex) => {
               return (
                 <div key={itemIndex} className="flex-1 flex flex-col md:flex-row max-w-max gap-x-2 items-center text-white/60">
-                  {item.title}
+                  <div>{item.title}</div>
+                  {item.stage && <div className="hidden md:flex">-</div>}
+                  {item.stage && <div>{item.stage}</div>}
                   <div className=" flex gap-x-4">
                     {item.icons?.map((icon, itemIndex) => {
                       return (

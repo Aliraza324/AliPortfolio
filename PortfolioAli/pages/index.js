@@ -21,7 +21,7 @@ const Home = () => {
           Transforming ideas <br /> Into <span className="text-accent"> Digital Reality</span>
         </motion.h1>
         {/* subtitle  */}
-        <motion.p variants={fadeIn('down',0.3)} initial='hidden' animate='show' exit='hidden' className="max-w-sm xl:max-w-xl mx-auto xl:mx-0 mb-0 xl:mb-16">Web-Developer and Digital Creative Director working in development field for 3 year so far,specialized in frontend-developer.</motion.p>
+        <motion.p variants={fadeIn('down',0.3)} initial='hidden' animate='show' exit='hidden' className="max-w-sm xl:max-w-xl mx-auto xl:mx-0 mb-0 xl:mb-16">Frontend Developer specializing in React.js, Next.js and Tailwind CSS. I build responsive, high-performance web applications with clean, scalable code and close attention to UI/UX detail.</motion.p>
         {/* buttton */}
         <div  className="flex justify-center xl:hidden relative py-5">
           <ProjectBtn/>

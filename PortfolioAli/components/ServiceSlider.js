@@ -7,42 +7,41 @@ import 'swiper/css/pagination'
 import { FreeMode, Pagination } from 'swiper'
 // icons
 import {
-  RxCrop,
-  RxPencil2,
   RxDesktop,
-  RxReader,
+  RxMobile,
+  RxLightningBolt,
   RxRocket,
-  RxArrowBottomLeft,
+  RxPencil2,
   RxArrowTopRight,
 } from "react-icons/rx";
 
 
 // data
-   const serviceData = [
-  {
-    icon: <RxCrop />,
-    title: 'Branding',
-    description: 'Create a unique and memorable design.',
-  },
-  {
-    icon: <RxPencil2 />,
-    title: 'Design',
-    description: 'Visually stunning and user-friendly designs for impact.',
-  },
+const serviceData = [
   {
     icon: <RxDesktop />,
-    title: 'Development',
-    description: 'Fast, responsive, and high-performance web solutions.',
+    title: 'Web Development',
+    description: 'Fast, scalable web apps built with React.js and Next.js.',
   },
   {
-    icon: <RxReader />,
-    title: 'Copywriting',
-    description: 'Engaging and persuasive content that drives action.',
+    icon: <RxMobile />,
+    title: 'Responsive Design',
+    description: 'Mobile-first layouts that work across every browser and device.',
+  },
+  {
+    icon: <RxLightningBolt />,
+    title: 'Performance',
+    description: 'Caching and lazy loading that cut load times by up to 32%.',
   },
   {
     icon: <RxRocket />,
     title: 'SEO',
-    description: 'Boost rankings and increase visibility with smart SEO.',
+    description: 'SEO best practices that grow organic traffic and visibility.',
+  },
+  {
+    icon: <RxPencil2 />,
+    title: 'UI/UX Design',
+    description: 'Clean, user-friendly interfaces with close attention to detail.',
   },
 ];
 
